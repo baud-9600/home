@@ -120,7 +120,8 @@ adb install -r app/build/outputs/apk/debug/app-debug.apk
 A release build needs a keystore at `signing/signing.keystore` with a matching
 `signing/signing.properties`. There is no fallback key in this repository:
 without one, `./gradlew assembleRelease` writes an unsigned APK rather than a
-wrongly signed one.
+wrongly signed one. A push to `main` that changes `versionName` creates the
+matching `v<version>` tag and starts the release workflow.
 
 The screenshot build is made with `-Pdemo`:
 
