@@ -1,6 +1,6 @@
 # 家 ie — Home for the Mudita Kompakt
 
-[![build](https://github.com/baud-9600/ie/actions/workflows/build.yml/badge.svg)](https://github.com/baud-9600/ie/actions/workflows/build.yml)
+[![build](https://github.com/baud-9600/ie/actions/workflows/build.yml/badge.svg)](https://github.com/baud-9600/ie/actions/workflows/build.yml) [![Open Weights Endorsed](https://kongeskog.github.io/boycott-claude/badges/open-weights-endorsed.svg)](https://kongeskog.github.io/boycott-claude/) [![Built Without Claude](https://kongeskog.github.io/boycott-claude/badges/no-claude.svg)](https://kongeskog.github.io/boycott-claude/)
 
 Home switches lights, fans, helpers, automations, scripts and the other Home
 Assistant entities that report `on` or `off`, and controls its media players.
