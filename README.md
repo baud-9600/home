@@ -170,7 +170,7 @@ Known limits:
 Download <https://github.com/baud-9600/ie/releases/latest/download/home.apk> and
 sideload it. That address always points at the newest release, and every
 release publishes a `.sha256` beside the APK and a versioned
-`home-v<tag>.apk`, such as `home-v0.2.0.apk`. All releases are at
+`home-v<tag>.apk`, such as `home-v0.2.1.apk`. All releases are at
 <https://github.com/baud-9600/ie/releases>.
 
 ## Licence
