@@ -1,6 +1,6 @@
 # Home for the Mudita Kompakt
 
-[![build](https://github.com/baud-9600/ie/actions/workflows/build.yml/badge.svg)](https://github.com/baud-9600/ie/actions/workflows/build.yml) [![Open Weights Endorsed](https://kongeskog.github.io/boycott-claude/badges/open-weights-endorsed.svg)](https://kongeskog.github.io/boycott-claude/) [![Built Without Claude](https://kongeskog.github.io/boycott-claude/badges/no-claude.svg)](https://kongeskog.github.io/boycott-claude/)
+[![build](https://github.com/baud-9600/home/actions/workflows/build.yml/badge.svg)](https://github.com/baud-9600/home/actions/workflows/build.yml) [![Open Weights Endorsed](https://kongeskog.github.io/boycott-claude/badges/open-weights-endorsed.svg)](https://kongeskog.github.io/boycott-claude/) [![Built Without Claude](https://kongeskog.github.io/boycott-claude/badges/no-claude.svg)](https://kongeskog.github.io/boycott-claude/)
 
 Home switches lights, fans, helpers, automations, scripts and the other Home
 Assistant entities that report `on` or `off`, and controls its media players.
@@ -167,11 +167,11 @@ Known limits:
 
 ## Getting it
 
-Download <https://github.com/baud-9600/ie/releases/latest/download/home.apk> and
+Download <https://github.com/baud-9600/home/releases/latest/download/home.apk> and
 sideload it. That address always points at the newest release, and every
 release publishes a `.sha256` beside the APK and a versioned
 `home-v<tag>.apk`, such as `home-v0.2.1.apk`. All releases are at
-<https://github.com/baud-9600/ie/releases>.
+<https://github.com/baud-9600/home/releases>.
 
 ## Licence
 
