@@ -15,7 +15,7 @@ android {
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "de.asdfghasdfgh.ie"
+        applicationId = "de.asdfghasdfgh.home"
         // The Kompakt runs Android 12 (API 31).
         minSdk = 30
         targetSdk = 31
