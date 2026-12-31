@@ -15,14 +15,14 @@ android {
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "de.asdfghasdfgh.ie"
+        applicationId = "de.asdfghasdfgh.home"
         // The Kompakt runs Android 12 (API 31).
         minSdk = 30
         targetSdk = 31
         // versionCode packs the release tag: major * 10_000_000 + minor * 10_000 + patch.
         // v0.1.0 -> 10000.
-        versionCode = 20_000
-        versionName = "0.2.0"
+        versionCode = 20_001
+        versionName = "0.2.1"
 
         buildConfigField("boolean", "DEMO", demo.toString())
         if (demo) applicationIdSuffix = ".demo"

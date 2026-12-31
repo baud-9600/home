@@ -1,16 +1,16 @@
-# 家 ie — Home for the Mudita Kompakt
+# Home for the Mudita Kompakt
 
 [![build](https://github.com/baud-9600/ie/actions/workflows/build.yml/badge.svg)](https://github.com/baud-9600/ie/actions/workflows/build.yml) [![Open Weights Endorsed](https://kongeskog.github.io/boycott-claude/badges/open-weights-endorsed.svg)](https://kongeskog.github.io/boycott-claude/) [![Built Without Claude](https://kongeskog.github.io/boycott-claude/badges/no-claude.svg)](https://kongeskog.github.io/boycott-claude/)
 
 Home switches lights, fans, helpers, automations, scripts and the other Home
 Assistant entities that report `on` or `off`, and controls its media players.
 It is one window for the Kompakt's e-ink screen, built with Mudita's MMD design
-system. Its application id is `de.asdfghasdfgh.ie`.
+system. Its application id is `de.asdfghasdfgh.home`.
 
 The app talks to an existing Home Assistant instance. There is no Home
-Assistant server, configuration or dashboard in this repository. *Ie* is 家, a
-house and the plain word for home. The launcher name is **Home** in English and
-**Zuhause** in German; in every other language it stays *Home*.
+Assistant server, configuration or dashboard in this repository. The launcher
+name is **Home** in English and **Zuhause** in German; in every other language
+it stays *Home*.
 
 | | |
 |:--:|:--:|
@@ -127,7 +127,7 @@ The screenshot build is made with `-Pdemo`:
 
 ```sh
 ./gradlew assembleDebug -Pdemo
-# -> app-debug.apk as de.asdfghasdfgh.ie.demo, with invented entities
+# -> app-debug.apk as de.asdfghasdfgh.home.demo, with invented entities
 ```
 
 It has no Home Assistant and no network, uses the same app icon and installs
@@ -167,10 +167,10 @@ Known limits:
 
 ## Getting it
 
-Download <https://github.com/baud-9600/ie/releases/latest/download/ie.apk> and
+Download <https://github.com/baud-9600/ie/releases/latest/download/home.apk> and
 sideload it. That address always points at the newest release, and every
 release publishes a `.sha256` beside the APK and a versioned
-`ie-v<tag>.apk`, such as `ie-v0.2.0.apk`. All releases are at
+`home-v<tag>.apk`, such as `home-v0.2.1.apk`. All releases are at
 <https://github.com/baud-9600/ie/releases>.
 
 ## Licence
